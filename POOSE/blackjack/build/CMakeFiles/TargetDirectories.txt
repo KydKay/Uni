@@ -1,0 +1,4 @@
+/home/kian/POOSE/blackjack/build/CMakeFiles/demo.dir
+/home/kian/POOSE/blackjack/build/CMakeFiles/blackjack_module.dir
+/home/kian/POOSE/blackjack/build/CMakeFiles/edit_cache.dir
+/home/kian/POOSE/blackjack/build/CMakeFiles/rebuild_cache.dir
