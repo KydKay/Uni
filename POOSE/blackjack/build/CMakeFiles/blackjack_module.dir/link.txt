@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -flto -shared  -o /home/kian/POOSE/blackjack/server/blackjack_module.cpython-312-x86_64-linux-gnu.so CMakeFiles/blackjack_module.dir/bindings/blackjack_bindings.cpp.o CMakeFiles/blackjack_module.dir/src/BlackJack.cpp.o 

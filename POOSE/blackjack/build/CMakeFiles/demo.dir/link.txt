@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/demo.dir/src/BlackJack.cpp.o CMakeFiles/demo.dir/examples/demo.cpp.o -o demo 
