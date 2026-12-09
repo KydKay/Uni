@@ -1,2 +1,2 @@
 # Uni
-Uni Projekte
+Projekte, welche ich für die Uni gemacht habe 
